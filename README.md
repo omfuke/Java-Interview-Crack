@@ -7,3 +7,18 @@ Java
 3) String, StringBuilder, StringBuffer, String Pool, ( equals and == ).
 4) Java Exception hierarchy and how it works (try catch finally finalize) nested try catch, throws, throwable, throw, propogation.
 
+
+
+
+
+
+
+LLD
+
+Points to Cover in LLD during Coding
+
+1) Design Should Cover all Functionality as per the requirement (classes, methods, entities)
+2) Add reusable methods for validation checks.
+3) Add Custom Exceptions
+4) Add ReentrantLock wherever required for the entity.
+
